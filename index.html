@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huella &amp; Café | Peluquería Canina &amp; Cafetería Pet Friendly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-banner">
+    <div class="container top-flex">
+      <span>PET FRIENDLY &bull; <strong>PELUQUERÍA CANINA + CAFETERÍA</strong></span>
+      <span>7 SISTEMAS DEL ECOSISTEMA &bull; FRONTEND + BACKEND + BD</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="#inicio" class="logo">
+        <span class="logo-title">Huella &amp; Café</span>
+        <span class="logo-sub">PELUQUERÍA CANINA &amp; CAFÉ</span>
+      </a>
+      <nav class="nav">
+        <a href="#sistemas">7 Sistemas</a>
+        <a href="#servicios">Peluquería</a>
+        <a href="#galeria">Galería de Fotos</a>
+        <a href="#turno" class="nav-btn">Agendar Turno</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="tag">CAFETERÍA PET FRIENDLY &amp; CUIDADO CANINO</span>
+        <h1>Tu Perro Se Relaja, Vos Tomás Un Buen Café</h1>
+        <p>Coordinamos el turno de baño y peluquería canina mientras disfrutás de nuestra cafetería con mesas aptas para perros y galletas naturales.</p>
+        <div class="hero-actions">
+          <a href="#servicios" class="btn-primary">Ver Servicios</a>
+          <a href="#galeria" class="btn-secondary">Agregar Fotos</a>
+        </div>
+      </div>
+
+      <div class="hero-card-visual">
+        <img id="hero-foto" src="img/portada-perro-cafe.jpg" alt="Perro disfrutando en cafetería pet friendly" onerror="this.style.display='none'" />
+        <div class="hero-badge-box">
+          <strong>Espacio Pet Friendly</strong>
+          <span>Agua fresca, sectores tranquilos y atención con cariño</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 SISTEMAS -->
+  <section id="sistemas" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">ARQUITECTURA MODULAR</span>
+        <h2>Los 7 Sistemas del Ecosistema</h2>
+        <p>Cada sistema resuelve una parte de la operación conjunta entre peluquería canina y cafetería pet friendly.</p>
+      </div>
+      <div id="grid-sistemas" class="systems-grid"></div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS DE PELUQUERÍA -->
+  <section id="servicios" class="section section-alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">PELUQUERÍA CANINA</span>
+        <h2>Elegí el Servicio Para Tu Perro</h2>
+        <p>Hacé clic en un servicio para seleccionarlo automáticamente en el turno sincronizado con el café.</p>
+      </div>
+      <div id="grid-servicios" class="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- AGREGAR IMÁGENES Y GALERÍA -->
+  <section id="galeria" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">FOTOS DEL ESPACIO Y DE LOS PERROS</span>
+        <h2>Agregar y Ver Imágenes</h2>
+        <p>Subí una foto desde tu computadora o pegá una ruta/URL (por ejemplo <code>img/mi-perro.jpg</code>) para sumarla a la galería.</p>
+      </div>
+
+      <form id="form-foto" class="photo-uploader">
+        <input type="text" id="foto-titulo" placeholder="Ej: Milo después del baño botánico" required />
+        <input type="text" id="foto-url" placeholder="Ruta o URL de imagen (opcional si subís archivo)" />
+        <input type="file" id="foto-archivo" accept="image/*" />
+        <button type="submit" class="btn-primary">Agregar Imagen</button>
+      </form>
+
+      <div id="grid-galeria" class="gallery-grid"></div>
+    </div>
+  </section>
+
+  <!-- RESERVA SINCRONIZADA CON CAFETERÍA -->
+  <section id="turno" class="section section-alt">
+    <div class="container booking-wrap">
+      <div class="info-box">
+        <span class="tag">SINCRONIZACIÓN EN TIEMPO REAL</span>
+        <h3>Turno de Peluquería + Mesa en Café</h3>
+        <p>Mientras el equipo cuida a tu perro en peluquería, podés quedarte en la cafetería y recibir aviso cuando esté listo.</p>
+        <ul class="info-list">
+          <li><strong>Horario:</strong> Martes a Domingo de 09:00 a 20:00</li>
+          <li><strong>Zona Pet:</strong> Comederos limpios, agua fresca y snacks aptos</li>
+          <li><strong>Cuidado:</strong> Respeto por tiempos y sensibilidad de cada perro</li>
+        </ul>
+      </div>
+
+      <form id="form-turno" class="turno-form">
+        <h3>Agendar Turno</h3>
+        <label>
+          Nombre del tutor/a
+          <input type="text" id="input-tutor" placeholder="Ej: Lucía Gómez" required />
+        </label>
+        <label>
+          Nombre y tamaño del perro
+          <input type="text" id="input-perro" placeholder="Ej: Toby - Mediano" required />
+        </label>
+        <label>
+          Servicio elegido
+          <input type="text" id="input-servicio" readonly required />
+        </label>
+        <label>
+          Preferencia en cafetería
+          <select id="input-mesa">
+            <option value="Mesa interior pet friendly">Mesa interior pet friendly</option>
+            <option value="Patio / vereda soleada">Patio / vereda soleada</option>
+            <option value="Solo retiro al finalizar">Solo retiro al finalizar</option>
+          </select>
+        </label>
+        <button type="submit" class="btn-primary">Confirmar Turno</button>
+        <div id="turno-msg" class="turno-msg hidden"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <span>Huella &amp; Café &mdash; Peluquería Canina &amp; Cafetería Pet Friendly</span>
+      <span>7 Sistemas &bull; HTML + CSS + JavaScript + API + SQL</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
